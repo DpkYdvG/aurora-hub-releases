@@ -1,7 +1,7 @@
 {
-  "versionCode": 2,
-  "versionName": "0.1.2",
-  "apkUrl": "https://github.com/DpkYdvG/aurora-hub-releases/releases/download/v0.1.2/aurora-hub-0.1.2.apk",
-  "sha256": "545ddd96c707973f45031f81a64d5679daa525a3ea0da230991e8a00ba57b4e5",
-  "notes": "Fit app icon to all launcher shapes"
+  "versionCode": 3,
+  "versionName": "0.1.3",
+  "apkUrl": "https://github.com/DpkYdvG/aurora-hub-releases/releases/download/v0.1.3/aurora-hub-0.1.3.apk",
+  "sha256": "ba6be5c7ee5fbdd022dd13074604f12dbf7a6270324bd601c265ef897ab99f76",
+  "notes": "Liquid glass bottom bar with frosted blur and sliding highlight"
 }
