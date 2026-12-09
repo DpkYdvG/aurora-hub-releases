@@ -1,7 +1,7 @@
 {
-  "versionCode": 4,
-  "versionName": "0.1.4",
-  "apkUrl": "https://github.com/DpkYdvG/aurora-hub-releases/releases/download/v0.1.4/aurora-hub-0.1.4.apk",
-  "sha256": "1a81996c30a0c09c608126f517ac9d760ea6e6b1f135a7bc21003fbbc7af527e",
-  "notes": "Groups and accounts with encrypted storage and duplicate check"
+  "versionCode": 5,
+  "versionName": "0.1.5",
+  "apkUrl": "https://github.com/DpkYdvG/aurora-hub-releases/releases/download/v0.1.5/aurora-hub-0.1.5.apk",
+  "sha256": "4cf6e9e114c9afd90775d09f32d312f9ece413470d799b9536dbace70c6bfa47",
+  "notes": "Per-group isolated browser with floating dock and Proton Mail"
 }
