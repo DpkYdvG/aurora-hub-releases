@@ -1,7 +1,7 @@
 {
-  "versionCode": 8,
-  "versionName": "0.1.8",
-  "apkUrl": "https://github.com/DpkYdvG/aurora-hub-releases/releases/download/v0.1.8/aurora-hub-0.1.8.apk",
-  "sha256": "4331ad2d6b97664d3f34c664ca3dd3900658f07d5037cd0075ab356b1b435258",
-  "notes": "Add Control Center screens"
+  "versionCode": 9,
+  "versionName": "0.1.9",
+  "apkUrl": "https://github.com/DpkYdvG/aurora-hub-releases/releases/download/v0.1.9/aurora-hub-0.1.9.apk",
+  "sha256": "0e3eca10888f05b782b0bf9ac7a8b97f19af83b9e5b77a5396ff64e66e3e6b3a",
+  "notes": "Automation rules with notification alerts"
 }
