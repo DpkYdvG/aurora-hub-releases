@@ -1,7 +1,7 @@
 {
-  "versionCode": 6,
-  "versionName": "0.1.6",
-  "apkUrl": "https://github.com/DpkYdvG/aurora-hub-releases/releases/download/v0.1.6/aurora-hub-0.1.6.apk",
-  "sha256": "1f5bc8febbf2e9ef80285bed6d242d68ccda405bcb327cb49c706caf0d8b1f30",
-  "notes": "App lock, password vault and encrypted backup"
+  "versionCode": 8,
+  "versionName": "0.1.8",
+  "apkUrl": "https://github.com/DpkYdvG/aurora-hub-releases/releases/download/v0.1.8/aurora-hub-0.1.8.apk",
+  "sha256": "4331ad2d6b97664d3f34c664ca3dd3900658f07d5037cd0075ab356b1b435258",
+  "notes": "Add Control Center screens"
 }
