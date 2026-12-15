@@ -1,7 +1,7 @@
 {
-  "versionCode": 9,
-  "versionName": "0.1.9",
-  "apkUrl": "https://github.com/DpkYdvG/aurora-hub-releases/releases/download/v0.1.9/aurora-hub-0.1.9.apk",
-  "sha256": "0e3eca10888f05b782b0bf9ac7a8b97f19af83b9e5b77a5396ff64e66e3e6b3a",
-  "notes": "Automation rules with notification alerts"
+  "versionCode": 10,
+  "versionName": "0.1.10",
+  "apkUrl": "https://github.com/DpkYdvG/aurora-hub-releases/releases/download/v0.1.10/aurora-hub-0.1.10.apk",
+  "sha256": "4cb2a7034b3b1ba89d787432be176904281b769b7c639c4179d1b88a701cd08b",
+  "notes": "Telegram alerts through a relay"
 }
