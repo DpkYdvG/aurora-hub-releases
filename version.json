@@ -1,7 +1,7 @@
 {
-  "versionCode": 10,
-  "versionName": "0.1.10",
-  "apkUrl": "https://github.com/DpkYdvG/aurora-hub-releases/releases/download/v0.1.10/aurora-hub-0.1.10.apk",
-  "sha256": "4cb2a7034b3b1ba89d787432be176904281b769b7c639c4179d1b88a701cd08b",
-  "notes": "Telegram alerts through a relay"
+  "versionCode": 11,
+  "versionName": "0.1.11",
+  "apkUrl": "https://github.com/DpkYdvG/aurora-hub-releases/releases/download/v0.1.11/aurora-hub-0.1.11.apk",
+  "sha256": "d1011104081da8bbfa72a6dbea3760b5b1c7400b592532edb9bc4c86006be34f",
+  "notes": "Free AI assistant through the relay"
 }
